@@ -1,5 +1,7 @@
 # ProcSight
 
+![ProcSight。プロセスの行と色分けした使用率の棒が並んだ画面の板を、虫眼鏡でのぞき込んでいる](docs/hero.png)
+
 日本語 | [English](README.en.md)
 
 Windows 11 の標準のタスク マネージャーの代わりに使う、日本語のプロセス管理ソフトです。Rust と egui で作った 1 つの exe で、インストールは要りません。

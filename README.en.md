@@ -1,5 +1,7 @@
 # ProcSight
 
+![ProcSight: a magnifying glass over a panel of process rows with color-coded usage bars](docs/hero.png)
+
 [日本語](README.md) | English
 
 A process manager for Windows 11 that replaces the built-in Task Manager. It is a single exe written in Rust and egui, needs no installer, and has a Japanese user interface.
